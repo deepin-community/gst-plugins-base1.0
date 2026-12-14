@@ -4,6 +4,10 @@ gst-plugins-base1.0 (1.24.13-0deepin6) unstable; urgency=medium
     with a NULL pointer and zero length   Upstream:
     https://gitlab.freedesktop.org/gstreamer/gstreamer/-
     /merge_requests/13429.patch
+  * fix(cve): CVE-2026-145195 (unknown) - rtspmessage: Always NULL-
+    terminate credential params   Upstream:
+    https://gitlab.freedesktop.org/gstreamer/gstreamer/-
+    /merge_requests/13447
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 14 Dec 2026 18:42:07 +0800
 
