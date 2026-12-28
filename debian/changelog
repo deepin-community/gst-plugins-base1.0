@@ -1,3 +1,12 @@
+gst-plugins-base1.0 (1.24.13-0deepin7) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-86476 (high) - audio: video: Validate audio/video
+    meta deserialization   Upstream:
+    https://github.com/GStreamer/gstreamer/commit/b8c770074ea7641ca915a2
+    d174e0433423f892e8
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 28 Dec 2026 08:09:01 +0800
+
 gst-plugins-base1.0 (1.24.13-0deepin6) unstable; urgency=medium
 
   * fix(cve): CVE-2026-145198 (unknown) - mikey: Don't call memcpy()
